@@ -989,4 +989,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0183-customers-who-never-order](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0183-customers-who-never-order) |
 | [0197-rising-temperature](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0197-rising-temperature) |
 | [0577-employee-bonus](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0577-employee-bonus) |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 <!---LeetCode Topics End-->
