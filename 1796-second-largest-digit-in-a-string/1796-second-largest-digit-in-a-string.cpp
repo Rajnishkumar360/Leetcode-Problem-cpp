@@ -4,10 +4,10 @@ public:
         int n = s.size();
         vector<int>arr;
         for(int i=0;i<n;i++){
-            if(s[i]>='0' && s[i]<='9'){
-                arr.push_back(s[i]-'0');
-            }else{
+            if(s[i]>='a' && s[i]<='z'){
                 continue;
+            }else{
+                arr.push_back(s[i]-'0');
             }
         }
         sort(arr.begin(),arr.end());
