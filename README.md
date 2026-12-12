@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2929-distribute-candies-among-children-ii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2929-distribute-candies-among-children-ii) |
 | [3099-harshad-number](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3099-harshad-number) |
+| [3270-find-the-key-of-the-numbers](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3270-find-the-key-of-the-numbers) |
 | [3360-stone-removal-game](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3360-stone-removal-game) |
 | [3405-count-the-number-of-arrays-with-k-matching-adjacent-elements](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3405-count-the-number-of-arrays-with-k-matching-adjacent-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3411-maximum-subarray-with-equal-products) |
