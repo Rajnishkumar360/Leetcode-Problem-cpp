@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2498-frog-jump-ii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2498-frog-jump-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2684-maximum-number-of-moves-in-a-grid) |
+| [2761-prime-pairs-with-target-sum](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2761-prime-pairs-with-target-sum) |
 | [2771-longest-non-decreasing-subarray-from-two-arrays](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2771-longest-non-decreasing-subarray-from-two-arrays) |
 | [2772-apply-operations-to-make-all-array-elements-equal-to-zero](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2772-apply-operations-to-make-all-array-elements-equal-to-zero) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2485-find-the-pivot-integer](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2485-find-the-pivot-integer) |
 | [2513-minimize-the-maximum-of-two-arrays](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2513-minimize-the-maximum-of-two-arrays) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2761-prime-pairs-with-target-sum](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2761-prime-pairs-with-target-sum) |
 | [2929-distribute-candies-among-children-ii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2929-distribute-candies-among-children-ii) |
 | [3099-harshad-number](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3099-harshad-number) |
 | [3270-find-the-key-of-the-numbers](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3270-find-the-key-of-the-numbers) |
@@ -597,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2413-smallest-even-multiple) |
 | [2513-minimize-the-maximum-of-two-arrays](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2513-minimize-the-maximum-of-two-arrays) |
+| [2761-prime-pairs-with-target-sum](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2761-prime-pairs-with-target-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -618,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1952-three-divisors](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1952-three-divisors) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+| [2761-prime-pairs-with-target-sum](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2761-prime-pairs-with-target-sum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2929-distribute-candies-among-children-ii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2929-distribute-candies-among-children-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3411-maximum-subarray-with-equal-products) |
