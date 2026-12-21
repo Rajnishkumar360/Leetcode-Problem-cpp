@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0507-perfect-number) |
 | [0523-continuous-subarray-sum](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0523-continuous-subarray-sum) |
+| [0556-next-greater-element-iii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0556-next-greater-element-iii) |
 | [0728-self-dividing-numbers](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0908-smallest-range-i](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0908-smallest-range-i) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0457-circular-array-loop) |
+| [0556-next-greater-element-iii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0556-next-greater-element-iii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0876-middle-of-the-linked-list](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0876-middle-of-the-linked-list) |
@@ -508,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0468-validate-ip-address](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0468-validate-ip-address) |
 | [0516-longest-palindromic-subsequence](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0516-longest-palindromic-subsequence) |
 | [0520-detect-capital](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0520-detect-capital) |
+| [0556-next-greater-element-iii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0556-next-greater-element-iii) |
 | [0678-valid-parenthesis-string](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0709-to-lower-case) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
