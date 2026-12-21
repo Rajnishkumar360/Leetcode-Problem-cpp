@@ -512,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0520-detect-capital) |
 | [0556-next-greater-element-iii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0556-next-greater-element-iii) |
 | [0678-valid-parenthesis-string](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0678-valid-parenthesis-string) |
+| [0686-repeated-string-match](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0686-repeated-string-match) |
 | [0709-to-lower-case](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0709-to-lower-case) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0796-rotate-string](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0796-rotate-string) |
@@ -815,6 +816,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0459-repeated-substring-pattern) |
+| [0686-repeated-string-match](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0796-rotate-string) |
 | [1668-maximum-repeating-substring](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1668-maximum-repeating-substring) |
 | [3407-substring-matching-pattern](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3407-substring-matching-pattern) |
@@ -1072,10 +1074,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0459-repeated-substring-pattern) |
+| [0686-repeated-string-match](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0686-repeated-string-match) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0459-repeated-substring-pattern) |
+| [0686-repeated-string-match](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0686-repeated-string-match) |
 ## Graph Theory
 |  |
 | ------- |
@@ -1173,4 +1177,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0912-sort-an-array) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
