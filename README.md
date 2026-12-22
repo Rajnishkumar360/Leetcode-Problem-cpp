@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1991-find-the-middle-index-in-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1992-find-all-groups-of-farmland) |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2040-kth-smallest-product-of-two-sorted-arrays](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2040-kth-smallest-product-of-two-sorted-arrays) |
 | [2256-minimum-average-difference](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2295-replace-elements-in-an-array) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1796-second-largest-digit-in-a-string) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1865-finding-pairs-with-a-certain-sum) |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2295-replace-elements-in-an-array](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2295-replace-elements-in-an-array) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
@@ -706,6 +708,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0819-most-common-word) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2351-first-letter-to-appear-twice](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/2351-first-letter-to-appear-twice) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/3186-maximum-total-damage-with-spell-casting) |
