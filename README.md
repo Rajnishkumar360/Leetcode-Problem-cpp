@@ -1135,6 +1135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0547-number-of-provinces](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1791-find-center-of-star-graph) |
 ## Pigeonhole Principle
 |  |
 | ------- |
