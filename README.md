@@ -436,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0222-count-complete-tree-nodes](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0354-russian-doll-envelopes) |
@@ -1240,4 +1241,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0686-repeated-string-match) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
