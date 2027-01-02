@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0912-sort-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0930-binary-subarrays-with-sum) |
 | [0989-add-to-array-form-of-integer](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0989-add-to-array-form-of-integer) |
+| [0994-rotting-oranges](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1030-matrix-cells-in-distance-order) |
@@ -621,6 +622,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0542-01-matrix](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0542-01-matrix) |
 | [0741-cherry-pickup](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0741-cherry-pickup) |
+| [0994-rotting-oranges](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0994-rotting-oranges) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1030-matrix-cells-in-distance-order) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1463-cherry-pickup-ii](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1463-cherry-pickup-ii) |
@@ -1092,6 +1094,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0684-redundant-connection) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0965-univalued-binary-tree) |
+| [0994-rotting-oranges](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rajnishkumar360/Leetcode-Problem-cpp/tree/master/1992-find-all-groups-of-farmland) |
